@@ -14,7 +14,7 @@
         android:layout_height="?attr/actionBarSize"
         android:background="?attr/colorPrimary"
         android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
-        app:title="Đổi mật khẩu "
+        app:title="Đổi mật khẩu"
         app:navigationIcon="?attr/homeAsUpIndicator" />
 
     <!-- Ảnh đổi mật khẩu -->
@@ -32,12 +32,17 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="30dp"
         android:hint="Mật khẩu cũ"
+        android:textColorHint="@color/black"
+        android:backgroundTint="@color/black"
         app:passwordToggleEnabled="true">
+
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/edtOldPassword"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:inputType="textPassword"/>
+            android:backgroundTint="@color/black"
+            android:inputType="textPassword"
+            android:textColor="@color/black" />
     </com.google.android.material.textfield.TextInputLayout>
 
     <!-- Mật khẩu mới -->
@@ -45,24 +50,35 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Mật khẩu mới"
+        android:backgroundTint="@color/black"
+        android:textColorHint="@color/black"
         app:passwordToggleEnabled="true">
+
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/edtNewPassword"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:inputType="textPassword"/>
+            android:backgroundTint="@color/black"
+            android:inputType="textPassword"
+            android:textColor="@color/black" />
     </com.google.android.material.textfield.TextInputLayout>
 
+    <!-- Xác nhận mật khẩu -->
     <com.google.android.material.textfield.TextInputLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Nhập lại mật khẩu mới"
+        android:backgroundTint="@color/black"
+        android:textColorHint="@color/black"
         app:passwordToggleEnabled="true">
+
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/edtConfirmPassword"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:inputType="textPassword"/>
+            android:backgroundTint="@color/black"
+            android:inputType="textPassword"
+            android:textColor="@color/black" />
     </com.google.android.material.textfield.TextInputLayout>
 
     <!-- Nút Lưu và Hủy -->
@@ -80,11 +96,11 @@
             android:layout_height="wrap_content"
             android:text="Lưu"
             android:backgroundTint="#2196F3"
-            android:textColor="@android:color/white"/>
+            android:textColor="@android:color/white" />
 
         <View
             android:layout_width="16dp"
-            android:layout_height="match_parent"/>
+            android:layout_height="match_parent" />
 
         <Button
             android:id="@+id/btnHuy"
@@ -93,7 +109,7 @@
             android:layout_height="wrap_content"
             android:text="Hủy"
             android:backgroundTint="#2196F3"
-            android:textColor="@android:color/white"/>
+            android:textColor="@android:color/white" />
     </LinearLayout>
 
 </LinearLayout>
